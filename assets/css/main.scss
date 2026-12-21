@@ -142,10 +142,47 @@ html {
     outline-offset: 2px;
 }
 
-.publication-author-note {
-    margin: 0.75rem 0 0;
-    font-size: 0.85em;
-    font-style: italic;
+.publications-section {
+    margin-top: 1em;
+    scroll-margin-top: 2em;
+
+    > summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1em;
+        padding-bottom: 0.35em;
+        border-bottom: 1px solid $border-color;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "";
+            width: 0.5em;
+            height: 0.5em;
+            border-right: 2px solid currentColor;
+            border-bottom: 2px solid currentColor;
+            transform: rotate(45deg);
+        }
+
+        > h1 {
+            margin: 0;
+            padding: 0;
+            border: 0;
+
+            &::before {
+                content: none;
+            }
+        }
+    }
+
+    &[open] > summary::after {
+        transform: rotate(225deg);
+    }
 }
 
 .paper-box[data-publication-type][hidden] {
