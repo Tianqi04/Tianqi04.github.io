@@ -53,11 +53,11 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
   </div>
   <div class="paper-box-text">
     <h3>P-DORM: Parameter-Wise Dynamic Optimizer-State Reset for Test-Time Adaptation</h3>
-    <span class="publication-tag">Project</span>
     <p><strong>Tianqi Xu</strong>, Junjie Hu, Jixiang Guo, Haixian Zhang, Zhang Yi, Tao He<br>
     <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></p>
     <div class="publication-resources" role="group" aria-label="P-DORM resources">
       <span role="link" aria-disabled="true">Paper</span>
+      <span class="publication-tag">Project</span>
       <a href="https://github.com/Tianqi04/P-DORM">Code</a>
       <span role="link" aria-disabled="true">Poster</span>
     </div>
