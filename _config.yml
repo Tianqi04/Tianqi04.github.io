@@ -17,7 +17,7 @@ google_analytics_id      :  # get google_analytics_id from https://analytics.goo
 # visitor map (FlagCounter Flag Map): create a free counter in "Flag Map" mode at
 # https://flagcounter.com/ and paste its ID here (the number in
 # https://s01.flagcounter.com/map/<ID>/...)
-flagcounter_id           :
+flagcounter_id           : "kKCx"
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
