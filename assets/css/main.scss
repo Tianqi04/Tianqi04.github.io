@@ -113,6 +113,78 @@ html {
 
 }
 
+.publications-filter:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.publications-filter button {
+    padding: 0.4rem 0.85rem;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+    background: transparent;
+    color: $text-color;
+    font: inherit;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.publications-filter button[aria-pressed="true"] {
+    border-color: #00369f;
+    background: #00369f;
+    color: #fff;
+}
+
+.publications-filter button:focus-visible {
+    outline: 2px solid #00369f;
+    outline-offset: 2px;
+}
+
+.publication-author-note {
+    margin: 0.75rem 0 0;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.paper-box[data-publication-type][hidden] {
+    display: none;
+}
+
+.paper-box[data-publication-type] .paper-box-image {
+    > div {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .badge {
+        position: static;
+        display: table;
+        margin: 0 0 0.55rem;
+        padding: 0.15rem 0.65rem;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.publication-resources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0 0 0.75rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid $border-color;
+    font-weight: 600;
+}
+
+.publication-resources [aria-disabled="true"] {
+    color: $gray;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 

@@ -30,12 +30,67 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 
 
 # 🔥 News
+- Dec. 2026: Our paper **P-DORM** was accepted at **ICLR 2027**.
+- Dec. 2026: Our paper **SaCTTA** was accepted for publication in **Neurocomputing**.
 - Jan. 20–27, 2026: Attended **AAAI 2026** in Singapore on behalf of our team to deliver a poster presentation for **CNM-UNet**.
 - Nov. 2025: Our work **CNM-UNet** is accepted at **AAAI 2026**. 
 
 # 📝 Publications 
 
-<div class='paper-box'>
+<div class="publications-filter" role="group" aria-label="Filter publications" hidden>
+  <button type="button" data-publication-filter="all" aria-pressed="true">All</button>
+  <button type="button" data-publication-filter="journal" aria-pressed="false">Journals</button>
+  <button type="button" data-publication-filter="conference" aria-pressed="false">Conferences</button>
+</div>
+
+<p class="publication-author-note"><sup>*</sup>Equal contribution. <sup>†</sup>Corresponding author.</p>
+
+<div class="paper-box" data-publication-type="conference">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">ICLR 2027</div>
+      <img src="{{ '/images/P-DORM_image.png' | relative_url }}" alt="P-DORM algorithm for selectively resetting optimizer states" width="1171" height="613" loading="lazy">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <h3>P-DORM: Parameter-Wise Dynamic Optimizer-State Reset for Test-Time Adaptation</h3>
+    <p><strong>Tianqi Xu</strong>, Junjie Hu, Jixiang Guo, Haixian Zhang, Zhang Yi, Tao He<sup>†</sup><br>
+    <em>ICLR 2027</em> (accepted)</p>
+    <div class="publication-resources" role="group" aria-label="P-DORM resources">
+      <span role="link" aria-disabled="true">Paper</span>
+      <span role="link" aria-disabled="true">Code</span>
+      <span role="link" aria-disabled="true">Poster</span>
+    </div>
+    <ul>
+      <li>Selectively resets stale optimizer states when past update directions conflict with current gradients, while preserving the adapted model weights.</li>
+      <li>Evaluated across four datasets and six test-time adaptation methods under five settings.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="paper-box" data-publication-type="journal">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">Neurocomputing</div>
+      <img src="{{ '/images/SaCTTA_image.png' | relative_url }}" alt="SaCTTA framework showing cross-layer attention, teacher–student adaptation, and adaptive learning rates" width="1452" height="800" loading="lazy">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <h3>SaCTTA: Selective Attention Continual Test-Time Adaptation for Medical Image Segmentation</h3>
+    <p><strong>Tianqi Xu</strong><sup>*</sup>, Jun Wu<sup>*</sup>, Junjie Hu, Jixiang Guo, Wei Liu, Lei Zhang, Zhang Yi, Tao He<sup>†</sup><br>
+    <em>Neurocomputing</em> (accepted)</p>
+    <div class="publication-resources" role="group" aria-label="SaCTTA resources">
+      <span role="link" aria-disabled="true">Paper</span>
+      <span role="link" aria-disabled="true">Code</span>
+    </div>
+    <ul>
+      <li>Uses cross-layer attention and adaptive learning rates to selectively update a segmentation model during continual test-time adaptation.</li>
+      <li>Evaluated on optic disc and cup, polyp, and prostate MRI segmentation.</li>
+    </ul>
+  </div>
+</div>
+
+<div class='paper-box' data-publication-type="conference">
   <div class='paper-box-image'>
     <div>
       <div class="badge">AAAI 2026</div>
@@ -45,7 +100,7 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
   <div class='paper-box-text' markdown="1">
 
 ### [CNM-UNet: Continuous Ordinary Differential Equations for Medical Image Segmentation](https://ojs.aaai.org/index.php/AAAI/article/view/38122)
-**Tianqi Xu**, Yashi Zhu, Quansong He, Yue Cao, Kaishen Wang, Zhang Yi, Tao He
+**Tianqi Xu**, Yashi Zhu, Quansong He, Yue Cao, Kaishen Wang, Zhang Yi, Tao He<sup>†</sup>
 *Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**), 2026*
 
 [**Paper**](/_pages/files/CNM-UNet_paper.pdf) | [**Code**](https://github.com/Tianqi04/CNM-UNet) | [**Poster**](/_pages/files/CNM-UNet_poster.png)
@@ -55,6 +110,8 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 - Designed a Dual Self-updating (DUSE) strategy based on Test-time Adaptation (TTA) principles to enhance cross-domain generalization.
 </div>
 </div>
+
+<script src="{{ '/assets/js/publications-filter.js' | relative_url }}" defer></script>
 
 # 💼 Research Experience
 
