@@ -144,11 +144,13 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 # 🖋 Academic Service
 - Reviewer of **ICLR 2027**.
 
-{% if site.clustrmaps_id %}
+{% if site.flagcounter_id %}
 # 🌍 Visitors
 
 <div class="visitor-map">
-  <script type="text/javascript" id="clustrmaps" src="https://clustrmaps.com/map_v2.js?d={{ site.clustrmaps_id }}&cl=ffffff&w=a"></script>
+  <a href="https://info.flagcounter.com/{{ site.flagcounter_id }}">
+    <img src="https://s01.flagcounter.com/map/{{ site.flagcounter_id }}/size_l/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" alt="Flag Counter" border="0">
+  </a>
 </div>
 {% endif %}
 
