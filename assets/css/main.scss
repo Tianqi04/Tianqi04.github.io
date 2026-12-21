@@ -222,6 +222,16 @@ html {
     color: $gray;
 }
 
+.visitor-map {
+    margin-top: 1rem;
+    text-align: center;
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
