@@ -61,8 +61,8 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
       <span role="link" aria-disabled="true">Poster</span>
     </div>
     <ul>
-      <li>Selectively resets stale optimizer states when past update directions conflict with current gradients, while preserving the adapted model weights.</li>
-      <li>Evaluated across four datasets and six test-time adaptation methods under five settings.</li>
+      <li>Selectively resets optimizer states when historical update directions conflict with current gradients.</li>
+      <li>Uses a parameter-aware reset criterion that accounts for differences in gradient alignment across parameters.</li>
     </ul>
   </div>
 </div>
@@ -83,8 +83,8 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
       <span role="link" aria-disabled="true">Code</span>
     </div>
     <ul>
-      <li>Uses cross-layer attention and adaptive learning rates to selectively update a segmentation model during continual test-time adaptation.</li>
-      <li>Evaluated on optic disc and cup, polyp, and prostate MRI segmentation.</li>
+      <li>Uses cross-layer attention to select and fuse informative features during continual test-time adaptation.</li>
+      <li>Adapts learning rates based on parameter sensitivity and divergence from source attention patterns to regulate updates.</li>
     </ul>
   </div>
 </div>
