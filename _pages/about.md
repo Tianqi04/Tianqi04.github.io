@@ -35,7 +35,7 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 - Jan. 20–27, 2026: Attended **AAAI 2026** in Singapore on behalf of our team to deliver a poster presentation for **CNM-UNet**.
 - Nov. 2025: Our work **CNM-UNet** is accepted at **AAAI 2026**. 
 
-<details class="publications-section" id="-publications" open>
+<details class="collapsible-section" id="-publications" open>
 <summary><h1>📝 Publications</h1></summary>
 
 <div class="publications-filter" role="group" aria-label="Filter publications" hidden>
@@ -53,11 +53,12 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
   </div>
   <div class="paper-box-text">
     <h3>P-DORM: Parameter-Wise Dynamic Optimizer-State Reset for Test-Time Adaptation</h3>
+    <span class="publication-tag">Project</span>
     <p><strong>Tianqi Xu</strong>, Junjie Hu, Jixiang Guo, Haixian Zhang, Zhang Yi, Tao He<br>
     <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></p>
     <div class="publication-resources" role="group" aria-label="P-DORM resources">
       <span role="link" aria-disabled="true">Paper</span>
-      <span role="link" aria-disabled="true">Code</span>
+      <a href="https://github.com/Tianqi04/P-DORM">Code</a>
       <span role="link" aria-disabled="true">Poster</span>
     </div>
     <ul>
@@ -80,7 +81,7 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
     <em><strong>Neurocomputing</strong></em></p>
     <div class="publication-resources" role="group" aria-label="SaCTTA resources">
       <span role="link" aria-disabled="true">Paper</span>
-      <span role="link" aria-disabled="true">Code</span>
+      <a href="https://github.com/Tianqi04/SaCTTA">Code</a>
     </div>
     <ul>
       <li>Uses cross-layer attention to select and fuse informative features during continual test-time adaptation.</li>
@@ -145,13 +146,15 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 - Reviewer of **ICLR 2027**.
 
 {% if site.flagcounter_id %}
-# 🌍 Visitors
+<details class="collapsible-section" id="-visitors" open>
+<summary><h1>🌍 Visitors</h1></summary>
 
 <div class="visitor-map">
   <a href="https://info.flagcounter.com/{{ site.flagcounter_id }}">
     <img src="https://s05.flagcounter.com/map/{{ site.flagcounter_id }}/size_l/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" alt="Flag Counter" border="0">
   </a>
 </div>
+</details>
 {% endif %}
 
 ---

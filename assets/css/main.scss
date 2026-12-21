@@ -142,7 +142,7 @@ html {
     outline-offset: 2px;
 }
 
-.publications-section {
+.collapsible-section {
     margin-top: 1em;
     scroll-margin-top: 2em;
 
@@ -220,6 +220,18 @@ html {
 
 .publication-resources [aria-disabled="true"] {
     color: $gray;
+}
+
+.publication-tag {
+    display: inline-block;
+    margin: 0.15rem 0 0.4rem;
+    padding: 0.05rem 0.55rem;
+    border: 1px solid #00369f;
+    border-radius: 999px;
+    color: #00369f;
+    font-size: 0.78em;
+    font-weight: 600;
+    line-height: 1.5;
 }
 
 .visitor-map {
