@@ -222,21 +222,6 @@ html {
     color: $gray;
 }
 
-.publication-tag {
-    display: inline-block;
-    padding: 0.05rem 0.55rem;
-    border: 1px solid #00369f;
-    border-radius: 999px;
-    color: #00369f;
-    font-size: 0.78em;
-    font-weight: 600;
-    line-height: 1.5;
-}
-
-.publication-resources .publication-tag {
-    align-self: center;
-}
-
 .visitor-map {
     margin-top: 1rem;
     text-align: center;

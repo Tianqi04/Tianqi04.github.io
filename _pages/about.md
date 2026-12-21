@@ -57,7 +57,7 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
     <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></p>
     <div class="publication-resources" role="group" aria-label="P-DORM resources">
       <span role="link" aria-disabled="true">Paper</span>
-      <span class="publication-tag">Project</span>
+      <span role="link" aria-disabled="true">Project</span>
       <a href="https://github.com/Tianqi04/P-DORM">Code</a>
       <span role="link" aria-disabled="true">Poster</span>
     </div>
