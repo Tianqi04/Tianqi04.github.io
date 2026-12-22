@@ -40,8 +40,8 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
 
 <div class="publications-filter" role="group" aria-label="Filter publications" hidden>
   <button type="button" data-publication-filter="all" aria-pressed="true">All</button>
-  <button type="button" data-publication-filter="journal" aria-pressed="false">Journals</button>
   <button type="button" data-publication-filter="conference" aria-pressed="false">Conferences</button>
+  <button type="button" data-publication-filter="journal" aria-pressed="false">Journals</button>
 </div>
 
 <div class="paper-box" data-publication-type="conference">
