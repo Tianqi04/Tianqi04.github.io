@@ -76,11 +76,11 @@ Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://
     </div>
   </div>
   <div class="paper-box-text">
-    <h3>SaCTTA: Selective Attention Continual Test-Time Adaptation for Medical Image Segmentation</h3>
+    <h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855">SaCTTA: Selective Attention Continual Test-Time Adaptation for Medical Image Segmentation</a></h3>
     <p><strong>Tianqi Xu</strong>, Jun Wu, Junjie Hu, Jixiang Guo, Wei Liu, Lei Zhang, Zhang Yi, Tao He<br>
     <em><strong>Neurocomputing</strong></em></p>
     <div class="publication-resources" role="group" aria-label="SaCTTA resources">
-      <span role="link" aria-disabled="true">Paper</span>
+      <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855">Paper</a>
       <a href="https://github.com/Tianqi04/SaCTTA">Code</a>
     </div>
     <ul>
