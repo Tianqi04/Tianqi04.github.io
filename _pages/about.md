@@ -57,8 +57,11 @@ Previously, I worked with [**Prof. Tao He**](https://ithet1007.github.io/) on ro
     <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></p>
     <div class="publication-resources" role="group" aria-label="P-DORM resources">
       <span role="link" aria-disabled="true">Paper</span>
+      <span class="publication-sep" aria-hidden="true">|</span>
       <a href="https://tianqi04.github.io/P-DORM-page/">Project</a>
+      <span class="publication-sep" aria-hidden="true">|</span>
       <a href="https://github.com/Tianqi04/P-DORM">Code</a>
+      <span class="publication-sep" aria-hidden="true">|</span>
       <span role="link" aria-disabled="true">Poster</span>
     </div>
     <ul>
@@ -81,6 +84,7 @@ Previously, I worked with [**Prof. Tao He**](https://ithet1007.github.io/) on ro
     <em><strong>Neurocomputing</strong></em></p>
     <div class="publication-resources" role="group" aria-label="SaCTTA resources">
       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855">Paper</a>
+      <span class="publication-sep" aria-hidden="true">|</span>
       <a href="https://github.com/Tianqi04/SaCTTA">Code</a>
     </div>
     <ul>
