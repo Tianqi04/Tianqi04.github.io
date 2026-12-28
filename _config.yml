@@ -35,7 +35,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=-y64GnYAAAAJ&hl=zh-CN"
   email            : "tianqixu692@gmail.com"
   cv               : "/_pages/files/CV.pdf"
-  research_statement : "/_pages/files/Research_Statement_Tianqi_Xu.pdf"
+  # research_statement : "/_pages/files/Research_Statement_Tianqi_Xu.pdf"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
