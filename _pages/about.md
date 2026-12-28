@@ -19,11 +19,11 @@ redirect_from:
 
 # About Me
 
-I am a fourth-year Software Engineering undergraduate at [**Sichuan University (SCU)**](http://www.scu.edu.cn/). Under the supervision of [**Prof. Tao He**](https://ithet1007.github.io/), I previously investigated robust medical image segmentation, with a focus on **Ordinary Differential Equations (ODEs)** and **Test-Time Adaptation (TTA)**.
+I am a fourth-year undergraduate studying Software Engineering at [**Sichuan University (SCU)**](http://www.scu.edu.cn/). My research interests span **Reinforcement Learning**, **Test-Time Learning**, and **Optimization**. I want to understand how models can learn efficiently from feedback during deployment and adapt reliably as conditions change.
 
-Currently, I am a remote research intern with [**Prof. Yuzhang Shang**](https://42shawn.github.io/) at [**University of Central Florida (UCF)**](https://www.ucf.edu/), where my interests center on **Vision-Language-Action (VLA)** models, particularly on enhancing their reasoning and generation capabilities.
+Previously, I worked with [**Prof. Tao He**](https://ithet1007.github.io/) on robust medical image segmentation, focusing on **Ordinary Differential Equations (ODEs)** and **Test-Time Adaptation (TTA)**. I also worked as a remote research intern with [**Prof. Yuzhang Shang**](https://42shawn.github.io/) at the [**University of Central Florida (UCF)**](https://www.ucf.edu/), where I focused on improving the reasoning and generation capabilities of **Vision-Language-Action (VLA)** models.
 
-**I am actively seeking Fall 2027 Ph.D. opportunities to further explore VLA and generalization.**
+**I am seeking Fall 2027 Ph.D. opportunities in machine learning.**
 
 
 **Email**: xutianqi@stu.scu.edu.cn / tianqixu692@gmail.com
