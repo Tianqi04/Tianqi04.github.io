@@ -55,15 +55,10 @@ Previously, I worked with [**Prof. Tao He**](https://ithet1007.github.io/) on ro
     <h3>P-DORM: Parameter-Wise Dynamic Optimizer-State Reset for Test-Time Adaptation</h3>
     <p><strong>Tianqi Xu</strong>, Junjie Hu, Jixiang Guo, Haixian Zhang, Zhang Yi, Tao He<br>
     <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</em></p>
-    <div class="publication-resources" role="group" aria-label="P-DORM resources">
-      <span role="link" aria-disabled="true">Paper</span>
-      <span class="publication-sep" aria-hidden="true">|</span>
-      <a href="https://tianqi04.github.io/P-DORM-page/">Project</a>
-      <span class="publication-sep" aria-hidden="true">|</span>
-      <a href="https://github.com/Tianqi04/P-DORM">Code</a>
-      <span class="publication-sep" aria-hidden="true">|</span>
-      <span role="link" aria-disabled="true">Poster</span>
-    </div>
+    <p><span aria-disabled="true">Paper</span> |
+    <a href="https://tianqi04.github.io/P-DORM-page/"><strong>Project</strong></a> |
+    <a href="https://github.com/Tianqi04/P-DORM"><strong>Code</strong></a> |
+    <span aria-disabled="true">Poster</span></p>
     <ul>
       <li>Selectively resets optimizer states when historical update directions conflict with current gradients.</li>
       <li>Uses a parameter-aware reset criterion that accounts for differences in gradient alignment across parameters.</li>
@@ -82,11 +77,8 @@ Previously, I worked with [**Prof. Tao He**](https://ithet1007.github.io/) on ro
     <h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855">SaCTTA: Selective Attention Continual Test-Time Adaptation for Medical Image Segmentation</a></h3>
     <p><strong>Tianqi Xu</strong>, Jun Wu, Junjie Hu, Jixiang Guo, Wei Liu, Lei Zhang, Zhang Yi, Tao He<br>
     <em><strong>Neurocomputing</strong></em></p>
-    <div class="publication-resources" role="group" aria-label="SaCTTA resources">
-      <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855">Paper</a>
-      <span class="publication-sep" aria-hidden="true">|</span>
-      <a href="https://github.com/Tianqi04/SaCTTA">Code</a>
-    </div>
+    <p><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226034855"><strong>Paper</strong></a> |
+    <a href="https://github.com/Tianqi04/SaCTTA"><strong>Code</strong></a></p>
     <ul>
       <li>Uses cross-layer attention to select and fuse informative features during continual test-time adaptation.</li>
       <li>Adapts learning rates based on parameter sensitivity and divergence from source attention patterns to regulate updates.</li>
